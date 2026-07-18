@@ -1,0 +1,17 @@
+# Root requirements — installs everything needed to run BOTH the model-training
+# notebook and the Flask backend. If you only need one part, use the smaller
+# requirements.txt inside that folder instead (model-training/ or webapp/backend/).
+
+# --- Model training (Jupyter notebook) ---
+pandas>=2.0.0
+numpy>=1.26.4
+scikit-learn==1.6.1
+imbalanced-learn>=0.12.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+jupyter>=1.0.0
+
+# --- Web app backend (Flask API) ---
+flask==3.1.0
+flask-cors==5.0.0
+joblib==1.4.2
